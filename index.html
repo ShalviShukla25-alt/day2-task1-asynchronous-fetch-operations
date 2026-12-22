@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rick and Morty Character Finder</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="container">
+
+        <header>
+            <p class="eyebrow">DAY 2 - TASK 1</p>
+            <h1>Character Finder</h1>
+            <p class="subtitle">
+                Search characters from Rick and Morty API
+            </p>
+        </header>
+
+        <form id="searchForm" class="search-form">
+
+            <label for="characterName">Character Name</label>
+
+            <div class="search-row">
+                <input
+                    type="text"
+                    id="characterName"
+                    placeholder="Enter character name"
+                >
+
+                <button type="submit" id="searchButton">
+                    Search
+                </button>
+            </div>
+
+            <p id="message" class="message">
+                Enter a character name to begin.
+            </p>
+
+        </form>
+
+        <section id="results" class="cards"></section>
+
+        <footer>
+            Data provided by Rick and Morty API.
+        </footer>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
