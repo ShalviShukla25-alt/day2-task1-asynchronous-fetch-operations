@@ -1,0 +1,157 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 36px 16px;
+    min-height: 100vh;
+    font-family: Arial, sans-serif;
+    color: #eef2ff;
+    background: #0b1020;
+}
+
+.container {
+    width: 100%;
+    max-width: 980px;
+    margin: auto;
+}
+
+header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.eyebrow {
+    color: #8b7bff;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+h1 {
+    font-size: 42px;
+    margin: 8px 0;
+}
+
+.subtitle {
+    color: #aab4ce;
+}
+
+.search-form {
+    background: #151d33;
+    border: 1px solid #293653;
+    border-radius: 18px;
+    padding: 22px;
+}
+
+label {
+    display: block;
+    margin-bottom: 10px;
+    font-weight: bold;
+}
+
+.search-row {
+    display: flex;
+    gap: 10px;
+}
+
+input {
+    flex: 1;
+    min-width: 0;
+    padding: 14px;
+    border-radius: 10px;
+    border: 1px solid #3b4968;
+    background: #0d1427;
+    color: white;
+    font-size: 16px;
+}
+
+button {
+    border: none;
+    border-radius: 10px;
+    padding: 0 22px;
+    color: white;
+    background: linear-gradient(110deg, #4778ff, #08b8c9);
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:disabled {
+    opacity: 0.6;
+    cursor: wait;
+}
+
+.message {
+    color: #aab4ce;
+    min-height: 22px;
+}
+
+.message.error {
+    color: #ff8c9a;
+}
+
+.message.success {
+    color: #62e2b4;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(
+        auto-fit,
+        minmax(220px, 1fr)
+    );
+    gap: 18px;
+    margin-top: 24px;
+}
+
+.card {
+    overflow: hidden;
+    border-radius: 16px;
+    background: #151d33;
+    border: 1px solid #293653;
+    transition: 0.2s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    border-color: #7b6cff;
+}
+
+.card img {
+    width: 100%;
+    aspect-ratio: 1;
+    object-fit: cover;
+}
+
+.card-content {
+    padding: 15px;
+}
+
+.card h2 {
+    margin: 0 0 10px;
+}
+
+.card p {
+    color: #b8c2d9;
+    font-size: 14px;
+}
+
+.status {
+    color: #9ee9d0 !important;
+}
+
+footer {
+    text-align: center;
+    color: #7886a5;
+    margin-top: 30px;
+}
+
+@media (max-width: 520px) {
+    .search-row {
+        flex-direction: column;
+    }
+
+    button {
+        padding: 14px;
+    }
+}
